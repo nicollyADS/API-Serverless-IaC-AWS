@@ -118,7 +118,6 @@ A API utiliza o modelo serverless, aproveitando a escalabilidade automática das
 ## **Resultado Esperado**
 - **API Gateway**: Endpoint da API exposto.
 - **Lambda**: Funções serverless que realizam o processamento.
-- **Cognito**: Controle de acesso e autenticação via JWT.
 - **DynamoDB**: Tabela onde os itens são armazenados.
 
 ---
